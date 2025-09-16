@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* Print-friendly tweaks */
+@media print {
+html, body { background: white; }
+}
